@@ -1,6 +1,6 @@
 {
   "name": "korean-public-price",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "공시가격 추이와 상가·오피스텔 기준시가를 조회하는 Node.js 라이브러리 | Korean official property price trends and commercial-property standard prices.",
   "keywords": [
     "korean",
